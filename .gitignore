@@ -1,0 +1,19 @@
+
+# Compiled executables
+*.exe
+*.obj
+*.dll
+
+# Debug and build files
+*.pdb
+*.ilk
+*.idb
+*.pch
+
+# IDE files
+.vs/
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
